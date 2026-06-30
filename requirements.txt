@@ -26,7 +26,7 @@ langchain-core==1.2.7
 langchain-openai==1.1.7
 langgraph==1.0.5
 langgraph-api==0.6.31
-langgraph-checkpoint==3.0.1
+langgraph-checkpoint==4.1.1
 langgraph-cli==0.4.11
 langgraph-prebuilt==1.0.5
 langgraph-runtime-inmem==0.22.0
